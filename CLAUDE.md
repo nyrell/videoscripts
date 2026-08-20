@@ -15,6 +15,9 @@ Scripts live in `bin/`:
   960x540 mp4/x264).
 - `video_make_mp4.sh` — convert videos to mp4 (x264), auto-detecting which files
   need conversion plus audio/deinterlace/pixel-format handling.
+- `video_make_seekable.sh` — re-encode to mp4 with a fixed keyframe interval
+  (`--keyframes SEC`) for smooth timeline scrubbing, keeping resolution and frame
+  rate untouched and the quality near-lossless.
 - `video_add_intro.sh` — prepend/append an intro/outro video via an ffmpeg
   complex filter.
 - `video_add_still_intro.sh` — prepend/append a still image as an intro/outro.
