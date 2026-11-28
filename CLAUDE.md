@@ -23,6 +23,11 @@ Scripts live in `bin/`:
 - `video_add_still_intro.sh` — prepend/append a still image as an intro/outro.
 - `video_create_titles.sh` — create a title clip from an image and duration.
 - `video_print_info.sh` / `video_info_diff.sh` — inspect/compare media metadata.
+- `image_upscale.sh` — the one image script: upscale the png/jpg/webp files 3x
+  with Real-ESRGAN (`realesr-animevideov3-x3`, fixed tile size `-t 200` so the
+  output is deterministic) into `script_output/`; `--keep-size` resizes back to
+  the original size. Needs `~/opt/realesrgan` (or `REALESRGAN_DIR`) and
+  ImageMagick `convert`/`identify`.
 
 ## Conventions
 
